@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nor Alya Rahma Dewi — Portofolio & Tugas</title>
+  <style>
+    :root {
+      --bg: #fff6f2;
+      --card: #ffffff;
+      --primary: #d98272;
+      --primary-dark: #b96050;
+      --text: #3d2c2e;
+      --muted: #7a6164;
+      --border: #f2dcd6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #fce4dc 0%, #fff0ea 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 3rem 1.5rem 2.25rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      background-color: var(--card);
+      color: var(--primary-dark);
+      border: 1px solid var(--border);
+      padding: 0.55rem 1.15rem;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    nav a:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1.25rem 3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    section {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      box-shadow: 0 4px 14px rgba(185, 96, 80, 0.06);
+    }
+
+    section h2 {
+      color: var(--primary-dark);
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+    }
+
+    section p {
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .rub-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background-color: #fffbfa;
+    }
+
+    .placeholder-box {
+      border: 2px dashed var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      color: var(--muted);
+      background-color: #fffbfa;
+      margin-bottom: 1rem;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 0.55rem 1.1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--primary-dark);
+      background-color: #fff6f2;
+      transition: all 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header id="menu">
+    <h1>Nor Alya Rahma Dewi</h1>
+    <p>NIM 2410715120007 · Sosial Ekonomi Perikanan, FPIK ULM</p>
+    <nav>
+      <a href="#tugas1">Tugas 1</a>
+      <a href="#tugas2">Tugas 2</a>
+      <a href="#tugas3">Tugas 3</a>
+      <a href="#tugas4">Tugas 4 (Indeks RUB)</a>
+      <a href="#tugas-akhir">Tugas Akhir</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TUGAS 1 -->
+    <section id="tugas1">
+      <h2>Tugas 1</h2>
+      <p>Ruang untuk konten atau tautan ke <code>tugas1.html</code>.</p>
+      <div class="btn-row">
+        <a class="btn" href="tugas1.html">Buka Tugas 1</a>
+        <a class="btn" href="#menu">♡ Kembali ke Menu</a>
+      </div>
+    </section>
+
+    <!-- TUGAS 2 -->
+    <section id="tugas2">
+      <h2>Tugas 2</h2>
+      <p>Ruang untuk konten atau tautan Tugas 2.</p>
+      <div class="btn-row">
+        <a class="btn" href="#menu">♡ Kembali ke Menu</a>
+      </div>
+    </section>
+
+    <!-- TUGAS 3 -->
+    <section id="tugas3">
+      <h2>Tugas 3</h2>
+      <p>Ruang untuk konten atau tautan Tugas 3.</p>
+      <div class="btn-row">
+        <a class="btn" href="#menu">♡ Kembali ke Menu</a>
+      </div>
+    </section>
+
+    <!-- TUGAS 4: INDEKS RUB (TERPISAH) -->
+    <section class="tugas4" id="tugas4">
+      <h2>Tugas 4 — Indeks RUB</h2>
+      <p>Terhubung langsung ke file terpisah <code>index-rub.html</code>.</p>
+      <iframe class="rub-frame" src="index-rub.html" title="Indeks RUB" allowfullscreen></iframe>
+      <div class="btn-row">
+        <a class="btn" href="index-rub.html" target="_blank" rel="noopener">Buka Layar Penuh</a>
+        <a class="btn" href="#menu">♡ Kembali ke Menu</a>
+      </div>
+    </section>
+
+    <!-- TUGAS AKHIR: KOSONG (TEMPEL SENDIRI) -->
+    <section id="tugas-akhir">
+      <h2>Tugas Akhir</h2>
+      <div class="placeholder-box">
+        <!-- Tempel kode atau iframe Tugas Akhir kamu di dalam bagian ini -->
+        Bagian Tugas Akhir masih kosong — silakan tempel kode atau tautan file Tugas Akhir kamu di sini.
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="#menu">♡ Kembali ke Menu</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Nor Alya Rahma Dewi
+  </footer>
+
+</body>
+</html>
